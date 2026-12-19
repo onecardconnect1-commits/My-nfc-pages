@@ -12,8 +12,8 @@
             font-family: 'Segoe UI', Arial, sans-serif;
         }
         body {
-            background: linear-gradient(135deg, #0f172a, #1e293b);
-            color: #f1f5f9;
+            background: linear-gradient(135deg, #000000, #1a1a1a);
+            color: #ffffff;
             min-height: 100vh;
             line-height: 1.6;
         }
@@ -24,20 +24,17 @@
         }
         header {
             text-align: center;
-            margin-bottom: 50px;
+            margin-bottom: 40px;
         }
-        h1 {
-            font-size: clamp(32px, 7vw, 48px);
-            font-weight: 800;
-            background: linear-gradient(135deg, #fbbf24, #f59e0b);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-            margin-bottom: 10px;
+        .logo {
+            max-width: 280px;
+            width: 80%;
+            height: auto;
+            margin-bottom: 20px;
         }
         .tagline {
             font-size: 18px;
-            color: #cbd5e1;
+            color: #cccccc;
             max-width: 500px;
             margin: 0 auto;
         }
@@ -57,8 +54,8 @@
             justify-content: center;
             gap: 12px;
             background: rgba(255,255,255,0.06);
-            border: 1px solid rgba(255,255,255,0.1);
-            color: #f8fafc;
+            border: 1px solid rgba(255,255,255,0.15);
+            color: #ffffff;
             padding: 18px 24px;
             border-radius: 14px;
             font-size: 17px;
@@ -83,7 +80,7 @@
             font-size: 20px;
             text-align: center;
             margin-bottom: 20px;
-            color: #e2e8f0;
+            color: #e2e8e2;
         }
         .social-grid {
             display: grid;
@@ -92,12 +89,12 @@
         }
         .social-card {
             background: rgba(255,255,255,0.04);
-            border: 1px solid rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.1);
             border-radius: 12px;
             padding: 24px 14px;
             text-align: center;
             text-decoration: none;
-            color: #e2e8f0;
+            color: #e2e8e2;
             transition: all 0.2s ease;
         }
         .social-card:hover {
@@ -127,7 +124,7 @@
             background: rgba(255,255,255,0.03);
             border-radius: 14px;
             padding: 30px 24px;
-            border: 1px solid rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,255,255,0.08);
             margin-top: 20px;
         }
         .about-section h2 {
@@ -136,7 +133,7 @@
             color: #fbbf24;
         }
         .about-section p {
-            color: #cbd5e1;
+            color: #cccccc;
             font-size: 15px;
             line-height: 1.7;
         }
@@ -145,7 +142,7 @@
             margin-top: 50px;
             padding-top: 25px;
             border-top: 1px solid rgba(255,255,255,0.08);
-            color: #64748b;
+            color: #777777;
             font-size: 13px;
         }
         @media (max-width: 480px) {
@@ -155,20 +152,24 @@
             .container {
                 padding: 25px 16px;
             }
+            .logo {
+                max-width: 220px;
+            }
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <!-- HEADER -->
+        <!-- HEADER WITH LOGO -->
         <header>
-            <h1>ZANTE BILLBOARD</h1>
+            <img src="zante-logo.png" alt="Zante Billboard" class="logo">
             <p class="tagline">Your guide to the best <span>events</span>, <span>parties</span> and <span>experiences</span> on the island</p>
         </header>
 
         <!-- MAIN NAVIGATION -->
         <nav class="nav-buttons">
-            <a href="https://zantebillboard.carrd.co/?googsrc=ai-uk" target="_blank" class="nav-btn">
+            <!-- ✅ BUY EVENT TICKETS NOW LINKS TO WHATSAPP -->
+            <a href="https://wa.me/447308040344?s=p" target="_blank" class="nav-btn">
                 <span class="emoji">🎟️</span>
                 <span>Buy Event Tickets</span>
             </a>
